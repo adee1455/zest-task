@@ -114,14 +114,12 @@ tbody tr:nth-child(even) td{
     font-weight: bold;
 }
 
-/* MODAL */
 
 .modal-overlay{
     position: fixed;
     inset: 0;
 
     background: rgba(0,0,0,0.55);
-    /* z-index: 999; */
     display: none;
     justify-content: center;
     align-items: center;

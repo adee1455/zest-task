@@ -203,7 +203,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST'){
         <div class="payment-options" id="paymentOptions">
 
             <div class="radio-group">
-              <!-- <div class="gr1"> -->
+             
                 <label>
                     <input type="radio"
                            name="payment_mode"
@@ -219,8 +219,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST'){
 
                     Cheque
                 </label>
-              <!-- </div> -->
-              <!-- <div class="gr2"> -->
+             
                 <label>
                     <input type="radio"
                            name="payment_mode"
@@ -235,7 +234,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST'){
 
                     Not Given
                 </label>
-             <!-- </div> -->
+
             </div>
 
         </div>
