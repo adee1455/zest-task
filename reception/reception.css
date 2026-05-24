@@ -1,0 +1,156 @@
+body{
+    margin: 0;
+    font-family: "Lato";
+    background: #e5e5e5;
+}
+
+.page-wrapper{
+    padding: 60px;
+}
+
+.container{
+    background: #f8f4ed;
+    border-radius: 12px;
+    padding-top: 80px;
+    padding-bottom: 120px;
+    padding-left: 120px;
+    padding-right: 120px;
+}
+
+.logo{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo img{
+    height: 200px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 30px 30px 60px rgba(0,0,0,0.3);
+    
+}
+
+thead{
+    background: #ff1010;
+}
+
+th{
+    color: white;
+    padding: 18px 14px;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 22px;
+    border-right: 1px solid #afafaf;
+}
+
+td{
+    background: white;
+    text-align: center;
+    padding: 18px 14px;
+    font-size: 18px;
+    line-height: 18px;
+    font-weight: 400;
+    border-right: 1px solid #afafaf;
+    
+}
+
+tbody tr:nth-child(even) td{
+    background: #f9e4e4;
+}
+
+.status-badge{
+    padding: 6px 16px;
+    border-radius: 30px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pending{
+    background: gray;
+}
+
+.assigned{
+    background: #16a34a;
+}
+
+.out{
+    background: orange;
+}
+
+.completed{
+    background: #2563eb;
+}
+
+.action-btn{
+    border: none;
+    border-radius: 20px;
+    padding: 8px 18px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.confirm-btn{
+    background: #ff1010;
+    color: white;
+}
+
+.dark-btn{
+    background: #222;
+    color: white;
+}
+
+.done-text{
+    color: #16a34a;
+    font-weight: bold;
+}
+
+/* MODAL */
+
+.modal-overlay{
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,0.55);
+    /* z-index: 999; */
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal{
+    background: #f8f4ed;
+    padding: 40px;
+    width: 420px;
+    border-radius: 12px;
+}
+
+.modal h3{
+    margin-bottom: 20px;
+}
+
+.modal select{
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    border-bottom: 1px solid red;
+}
+
+.submit-btn{
+    width: 180px;
+    margin: 30px auto 0;
+    display: block;
+    background: #ff1010;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 30px;
+    cursor: pointer;
+}
