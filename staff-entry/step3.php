@@ -29,11 +29,11 @@ if($_SERVER['REQUEST_METHOD'] == 'POST'){
           background-color: #e5e5e5;
     }
     .container{
-        width: 1300px;
-        margin: 100px auto;
-        background: #f8f4ed;
-        padding: 40px;
-        border-radius: 10px;
+           width: 1100px;
+            margin: 30px auto;
+            background: #f8f4ed;
+            padding: 40px;
+            border-radius: 10px;
     }
     .logo{
             text-align: center;

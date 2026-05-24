@@ -21,8 +21,8 @@ $result = mysqli_query($conn, $query);
             background-color: #e5e5e5;
         }
         .container{
-            width: 1300px;
-            margin: 100px auto;
+            width: 1100px;
+            margin: 30px auto;
             background: #f8f4ed;
             padding: 40px;
             border-radius: 10px;
@@ -46,11 +46,11 @@ $result = mysqli_query($conn, $query);
         }
         .logo img{
            
-            height: 180px;
+            height: 170px;
         }
 
         .zest{
-        padding-bottom: 20px;
+        padding-bottom: 10px;
         font-size: 38px;
         font-weight: 700;
         text-align: center;
@@ -116,7 +116,9 @@ $result = mysqli_query($conn, $query);
     <div class="container">
 
         <div class="logo">
-            <img src="../assets/zest_logo.png" alt="">
+             <a href="/zest-tour/reception/index.php">
+                    <img src="../assets/zest_logo.png" alt="">
+                </a>
         </div>
 
         <div class="heading">
